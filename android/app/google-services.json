@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "185417386962",
+    "firebase_url": "https://monitoring228-35e07-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "monitoring228-35e07",
+    "storage_bucket": "monitoring228-35e07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185417386962:android:13274b6131c37d727ad60b",
+        "android_client_info": {
+          "package_name": "monitoring228.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "185417386962-jnoei5ec40mocmfv4nnhu7k3maisropl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcbmbneh2qwZ6oz1oCcYFUXjwpTsQIId4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "185417386962-jnoei5ec40mocmfv4nnhu7k3maisropl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "185417386962-ug0kk6s5fesktka5ffln98mt8p64r7oe.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.monitoring228"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
